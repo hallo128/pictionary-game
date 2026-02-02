@@ -12,7 +12,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const apiKey = process.env.DOUBAO_API_KEY;
+    const apiKey = process.env.DOUBAO_API_KEY || '1095e19e-37e8-433f-8b96-6810e6ba4cd3';
     
     if (!apiKey) {
       return NextResponse.json(
